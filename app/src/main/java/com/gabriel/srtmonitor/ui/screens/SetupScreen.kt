@@ -275,8 +275,8 @@ fun SetupScreen(
                         .fillMaxWidth()
                         .padding(top = 18.dp)
                         .clip(RoundedCornerShape(8.dp))
-                        .background(Palette.Surface.copy(alpha = 0.85f))
-                        .border(1.dp, Palette.Outline.copy(alpha = 0.6f), RoundedCornerShape(8.dp))
+                        .background(Palette.DataFill)
+                        .border(1.dp, Palette.DataBorder, RoundedCornerShape(8.dp))
                         .padding(horizontal = 14.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {

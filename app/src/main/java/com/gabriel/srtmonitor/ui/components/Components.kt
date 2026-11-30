@@ -159,8 +159,8 @@ fun SegmentedControl(
     Row(
         modifier
             .clip(RoundedCornerShape(8.dp))
-            .background(Palette.Field)
-            .border(1.dp, Palette.Outline, RoundedCornerShape(8.dp))
+            .background(Palette.DataFill)
+            .border(1.dp, Palette.DataBorder, RoundedCornerShape(8.dp))
             .padding(3.dp),
     ) {
         options.forEachIndexed { i, label ->
@@ -232,12 +232,12 @@ fun LabeledField(
             trailingIcon = trailing,
             shape = RoundedCornerShape(6.dp),
             colors = OutlinedTextFieldDefaults.colors(
-                focusedContainerColor = Palette.Field,
-                unfocusedContainerColor = Palette.Field,
+                focusedContainerColor = Palette.DataFill,
+                unfocusedContainerColor = Palette.DataFill,
                 focusedBorderColor = Palette.Accent,
-                unfocusedBorderColor = Palette.Outline,
+                unfocusedBorderColor = Palette.DataBorder,
                 errorBorderColor = Palette.Bad,
-                errorContainerColor = Palette.Field,
+                errorContainerColor = Palette.DataFill,
                 cursorColor = Palette.Accent,
                 focusedTextColor = Palette.Text,
                 unfocusedTextColor = Palette.Text,
@@ -258,9 +258,10 @@ fun PrimaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifi
         enabled = enabled,
         shape = RoundedCornerShape(6.dp),
         colors = ButtonDefaults.buttonColors(
-            containerColor = Palette.Accent,
-            disabledContainerColor = Palette.Accent.copy(alpha = 0.3f),
-            disabledContentColor = Color.White.copy(alpha = 0.5f),
+            containerColor = Palette.Go,
+            contentColor = Palette.OnGo,
+            disabledContainerColor = Palette.Go.copy(alpha = 0.25f),
+            disabledContentColor = Palette.Text.copy(alpha = 0.4f),
         ),
         modifier = modifier.height(48.dp),
     ) {
@@ -384,8 +385,8 @@ fun Card(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, content: 
         modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(10.dp))
-            .background(Palette.Surface.copy(alpha = 0.85f))
-            .border(1.dp, Palette.Outline.copy(alpha = 0.6f), RoundedCornerShape(10.dp))
+            .background(Palette.DataFill)
+            .border(1.dp, Palette.DataBorder, RoundedCornerShape(10.dp))
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
     ) { content() }
 }

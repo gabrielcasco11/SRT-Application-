@@ -164,7 +164,7 @@ private fun StreamThumbnail(config: StreamConfig, canPlay: Boolean) {
             .fillMaxWidth()
             .aspectRatio(16f / 9f)
             .background(
-                Brush.linearGradient(listOf(Color(0xFF0F2547), Color(0xFF0A1428), Color(0xFF14305A))),
+                Brush.linearGradient(listOf(Color(0xFF16240E), Color(0xFF050805), Color(0xFF1E3311))),
             ),
     ) {
         if (bitmap != null && config.isConfigured) {
@@ -215,8 +215,8 @@ private fun InfoTile(label: String, value: String, modifier: Modifier = Modifier
     Column(
         modifier
             .clip(RoundedCornerShape(8.dp))
-            .background(Palette.Surface.copy(alpha = 0.85f))
-            .border(1.dp, Palette.Outline.copy(alpha = 0.6f), RoundedCornerShape(8.dp))
+            .background(Palette.DataFill)
+            .border(1.dp, Palette.DataBorder, RoundedCornerShape(8.dp))
             .padding(horizontal = 12.dp, vertical = 10.dp),
     ) {
         Text(label, color = Palette.Muted, fontSize = 10.sp, letterSpacing = 1.sp, fontWeight = FontWeight.SemiBold)

@@ -1,4 +1,4 @@
 <resources>
-    <color name="bg">#FF070D1A</color>
-    <color name="launcher_bg">#FF0B1730</color>
+    <color name="bg">#FF000000</color>
+    <color name="launcher_bg">#FF000000</color>
 </resources>

@@ -499,8 +499,8 @@ private fun StatTile(label: String, value: String, modifier: Modifier, valueColo
     Column(
         modifier
             .clip(RoundedCornerShape(8.dp))
-            .background(Palette.Surface.copy(alpha = 0.85f))
-            .border(1.dp, Palette.Outline.copy(alpha = 0.6f), RoundedCornerShape(8.dp))
+            .background(Palette.DataFill)
+            .border(1.dp, Palette.DataBorder, RoundedCornerShape(8.dp))
             .padding(10.dp),
     ) {
         Text(label, color = Palette.Muted, fontSize = 9.sp, letterSpacing = 0.8.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
